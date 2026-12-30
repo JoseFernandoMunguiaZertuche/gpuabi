@@ -9,6 +9,8 @@ frozen, the ABI structs, status codes and C++ API may change between minor relea
 
 ### Fixed
 
+- Scheduler selects shape classes from the model instead of fixed thresholds, and rejects requests longer than the largest class (#45).
+
 - Mock runtime: cancelling a streaming request ends its stream with a FINAL, CANCELLED entry (#15).
 
 ## [0.2.0] - 2026-12-24
