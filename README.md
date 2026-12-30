@@ -33,7 +33,7 @@
 ## Headline result
 
 **No measured result yet: the mock backend passes 100 tests; no real-weight inference has run.**
-The 100 tests (72 unit, 28 integration) run on the CPU mock backend, and the count is what `ctest -N` reports; CI fails if this line drifts from it. Receipt: the local CI replay [`receipts/ci/2026-12-25-mock-stream-cancel.log`](receipts/ci/2026-12-25-mock-stream-cancel.log). No GPU throughput or latency has been measured. Every number in this repo is listed with its evidence in [CLAIMS.md](CLAIMS.md).
+The 100 tests (72 unit, 28 integration) run on the CPU mock backend, and the count is what `ctest -N` reports; CI fails if this line drifts from it. Receipt: the local CI replay [`receipts/ci/2026-12-30-mock-scheduler-shape-classes.log`](receipts/ci/2026-12-30-mock-scheduler-shape-classes.log). No GPU throughput or latency has been measured. Every number in this repo is listed with its evidence in [CLAIMS.md](CLAIMS.md).
 
 gpuabi is a serving runtime for LLM inference with a stable ABI (application binary interface): front-ends and model adapters enqueue requests into ring buffers, and a persistent scheduler that owns batching, kernel dispatch and the paged KV cache does the rest. Front-ends talk to the ABI, not to the model or the GPU vendor's API.
 
